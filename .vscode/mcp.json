@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "aiCampusCompanion": {
+      "type": "http",
+      "url": "http://localhost:80/mcp"
+    }
+  }
+}
