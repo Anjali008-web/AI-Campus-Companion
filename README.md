@@ -79,7 +79,7 @@ docker build -t ai-campus-companion .
 ### 3. Run the Gateway
 
 ```bash
-docker run --rm -p 80:80 ai-campus-companion
+docker run --rm -p 80:80 --env-file .env ai-campus-companion
 ```
 
 The MCP endpoint is available at:
@@ -165,7 +165,7 @@ Python Task Service -> GraftCode Gateway -> MCP Client
 
 ## Run with Docker
 Build: docker build -t ai-campus-companion .
-Run: docker run --rm -p 80:80 ai-campus-companion
+Run: docker run --rm -p 80:80 --env-file .env ai-campus-companion
 
 MCP endpoint: http://localhost:80/mcp
 
