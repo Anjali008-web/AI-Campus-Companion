@@ -29,7 +29,7 @@ MCP endpoint: http://localhost:80/mcp
 Python, Docker, GraftCode Gateway, MCP.
 
 ## Testing
-Successfully tested MCP initialization, tool discovery, task creation, task listing, and task completion.
+Successfully integrated with GitHub Copilot Agent through the GraftCode MCP Gateway. The `add_task` and `list_tasks` tools were successfully tested through Copilot Agent, while `complete_task` was successfully tested through the MCP endpoint.
 
 ## Limitation
-Tasks are stored in memory and reset when the service restarts. An external AI agent has not yet been connected.
+Tasks are stored in memory and reset when the service restarts.
