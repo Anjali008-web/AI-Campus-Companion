@@ -86,6 +86,13 @@ The MCP endpoint is available at:
 
 `http://localhost:80/mcp`
 
+### Environment Setup
+
+1. Create a GraftCode project in the GraftCode Portal.
+2. Generate a Project Key.
+3. Create a `.env` file in the project root.
+4. Add `GC_PROJECT_KEY=YOUR_GRAFTCODE_PROJECT_KEY` to it.
+5. Never commit your `.env` file to Git.
 ## GraftCode Integration
 
 The project uses GraftCode Gateway to expose Python class methods as MCP-compatible tools.
